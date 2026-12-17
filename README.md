@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Intuit TurboTax Desktop](https://intuit.com)**  
-
-  Flagship local Windows and macOS tax preparation software offering step-by-step deduction interviews, direct W-2/1099 imports, Forms Mode inspection, and federal e-filing.
-
-
-
-- **[H&R Block Tax Software (Desktop)](https://hrblock.com)**  
-
-  Downloadable desktop tax suite for Windows and macOS featuring local `.tax` file storage, Schedule C/D/E support, audit guidance, and electronic filing.
-
-
-
-- **[TaxAct Desktop](https://taxact.com)**  
-
-  Local desktop tax preparation software for individuals, sole proprietors, and partnerships/corporations with comprehensive form libraries and prior-year data imports.
-
-
-
-- **[Drake Tax](https://drakesoftware.com)**  
-
-  High-speed professional desktop tax preparation suite favored by CPAs and Enrolled Agents for multi-state returns, batch e-filing, and integrated tax planning.
-
-
-
-- **[StudioTax](https://studiotax.com)**  
-
-  NETFILE-certified Canadian desktop tax preparation software for Windows and macOS keeping all T1 personal tax returns stored locally on the user's machine.
-
-
-
-- **[UFile for Windows](https://ufile.ca)**  
-
-  Canadian desktop and online tax preparation application featuring automated tax optimization for couples/families, CRA Auto-fill my return, and NETFILE submission.
-
-
-
-- **[TaxSlayer Pro](https://taxslayerpro.com)**  
-
-  Professional tax preparation software offered in both desktop and web editions with paperless office tools, bank products, and multi-office management.
-
-
-
-- **[Thomson Reuters UltraTax CS](https://thomsonreuters.com)**  
-
-  Enterprise-grade desktop and virtual-office tax compliance suite for accounting firms handling complex 1040, 1120, 1065, 1041, and multi-state returns.
-
-
-
-- **[Intuit ProSeries Tax](https://intuit.com)**  
-
-  Professional Windows desktop tax software built for high-volume tax practices featuring form-based data entry, client checklists, and QuickBooks integration.
-
-
-
-- **[Intuit Lacerte Tax](https://intuit.com)**  
-
-  Comprehensive desktop tax preparation system designed for CPAs and firms managing complex individual, corporate, partnership, and fiduciary tax returns.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits |
+| --- | --- | --- | --- |
+| **[Intuit TurboTax Desktop](https://intuit.com)** | Flagship local Windows and macOS tax preparation software offering step-by-step deduction interviews, direct W-2/1099 imports, Forms Mode inspection, and federal e-filing. | Starts at **$84–$94/yr** (Deluxe Desktop; includes 5 federal e-files + 1 state download). | No permanent free tier; free to download, install, and calculate refund, but license purchase required to print or e-file. |
+| **[H&R Block Tax Software (Desktop)](https://hrblock.com)** | Downloadable desktop tax suite for Windows and macOS featuring local `.tax` file storage, Schedule C/D/E support, audit guidance, and electronic filing. | Starts at **$50/yr** (Basic Desktop; includes 5 federal e-files; state extra). | No permanent free tier; free to download, install, and enter tax data, but license purchase required to print or e-file. |
+| **[TaxAct Desktop](https://taxact.com)** | Local desktop tax preparation software for individuals, sole proprietors, and partnerships/corporations with comprehensive form libraries and prior-year data imports. | Starts at **$44.99/yr** (Basic Download; 5 federal e-files, state extra); Pro PPR from **$159.99/yr**. | Consumer Desktop has no free trial (upfront purchase required); Professional Desktop offers a free in-season evaluation trial (no live e-filing). |
+| **[Drake Tax](https://drakesoftware.com)** | High-speed professional desktop tax preparation suite favored by CPAs and Enrolled Agents for multi-state returns, batch e-filing, and integrated tax planning. | Starts at **$379.99/yr** (Pay-Per-Return Desktop, includes 10 returns); Online from **$299.99/yr**. | Free evaluation trial/demo download with watermarked print/view; live e-filing and SSN edits disabled. |
+| **[StudioTax](https://studiotax.com)** | NETFILE-certified Canadian desktop tax preparation software for Windows and macOS keeping all T1 personal tax returns stored locally on the user's machine. | Starts at **$17.50 CAD/yr** (covers up to 10 returns). | Free forever (no license needed) for filers with total income ≤ $20,000 (≤ $40,000 combined) or residents of NT, YT, or NU. |
+| **[UFile for Windows](https://ufile.ca)** | Canadian desktop and online tax preparation application featuring automated tax optimization for couples/families, CRA Auto-fill my return, and NETFILE submission. | Starts at **$26.99 CAD/yr** (UFile 4 Windows; 4 returns + 4 modest-income returns). | No free tier or trial for Windows desktop (license key required upfront; free filing offers apply only to UFile Online). |
+| **[TaxSlayer Pro](https://taxslayerpro.com)** | Professional tax preparation software offered in both desktop and web editions with paperless office tools, bank products, and multi-office management. | Starts at **$1,395/yr** (Pro Classic Desktop; unlimited 1040 returns and all states). | Free trial/demo download (no credit card required); full feature exploration except live return transmission. |
+| **[Thomson Reuters UltraTax CS](https://thomsonreuters.com)** | Enterprise-grade desktop and virtual-office tax compliance suite for accounting firms handling complex 1040, 1120, 1065, 1041, and multi-state returns. | Starts at **$2,500/yr** (entry/Express 100 bundles; full suites $4,000–$17,000+/yr). | No free tier or self-service free trial; guided demo available only via sales consultation. |
+| **[Intuit ProSeries Tax](https://intuit.com)** | Professional Windows desktop tax software built for high-volume tax practices featuring form-based data entry, client checklists, and QuickBooks integration. | Starts at **$539/yr** (ProSeries Professional PPR base license + ~$69/return). | No self-service free desktop trial; guided test drives/demos available via sales (7-day free trial via select 3rd-party cloud hosts). |
+| **[Intuit Lacerte Tax](https://intuit.com)** | Comprehensive desktop tax preparation system designed for CPAs and firms managing complex individual, corporate, partnership, and fiduciary tax returns. | Starts at **$600–$650+/yr** (Fast Path base license + ~$105/1040 or ~$148/business return). | Free evaluation trial for new customers; desktop trial disables live e-filing and official printing. |
 
 
 
