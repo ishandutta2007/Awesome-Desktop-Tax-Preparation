@@ -1,4 +1,4 @@
-﻿![Awesome Desktop Tax Preparation Banner](assets/banner.svg)
+![Awesome Desktop Tax Preparation Banner](assets/banner.svg)
 
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
@@ -56,43 +56,43 @@ The global tax preparation and management software market is valued at approxima
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[ERPNext (Global Tax & Compliance Modules)](https://github.com/frappe/erpnext)** <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="GitHub stars"/></a>  
+- **[ERPNext (Global Tax & Compliance Modules)](https://github.com/frappe/erpnext)** <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="GitHub_Stars"/></a>  
   Full-featured open-source ERP providing localized tax templates, GST/VAT returns, TDS (Tax Deducted at Source), and 1099 vendor reporting.
 
-- **[Actual Budget](https://github.com/actualbudget/actual)** <a href="https://github.com/actualbudget/actual/stargazers"><img src="https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Actual Budget](https://github.com/actualbudget/actual)** <a href="https://github.com/actualbudget/actual/stargazers"><img src="https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white" alt="GitHub_Stars"/></a>  
   Local-first personal finance and envelope budgeting desktop/self-hosted app with transaction categorization and CSV/OFX exports for tax preparation.
 
-- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** <a href="https://github.com/firefly-iii/firefly-iii/stargazers"><img src="https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** <a href="https://github.com/firefly-iii/firefly-iii/stargazers"><img src="https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white" alt="GitHub_Stars"/></a>  
   Self-hosted personal finances manager supporting multi-currency ledgers, deductible expense tagging, and year-end tax reporting.
 
-- **[PyMuPDF (`fitz`)](https://github.com/pymupdf/PyMuPDF)** <a href="https://github.com/pymupdf/PyMuPDF/stargazers"><img src="https://img.shields.io/github/stars/pymupdf/PyMuPDF?style=social&color=white" alt="GitHub stars"/></a>  
+- **[PyMuPDF (`fitz`)](https://github.com/pymupdf/PyMuPDF)** <a href="https://github.com/pymupdf/PyMuPDF/stargazers"><img src="https://img.shields.io/github/stars/pymupdf/PyMuPDF?style=social&color=white" alt="GitHub_Stars"/></a>  
   High-performance open-source PDF manipulation library widely used in custom desktop tax tools to fill, flatten, and merge multi-page tax return packets.
 
-- **[Akaunting (with Local Tax & GST/VAT Engines)](https://github.com/akaunting/akaunting)** <a href="https://github.com/akaunting/akaunting/stargazers"><img src="https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Akaunting (with Local Tax & GST/VAT Engines)](https://github.com/akaunting/akaunting)** <a href="https://github.com/akaunting/akaunting/stargazers"><img src="https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source self-hosted accounting platform supporting compound tax rates, withholding taxes, and tax summary reports for small-business year-end filing.
 
-- **[Beancount (Plain-Text Accounting)](https://github.com/beancount/beancount)** <a href="https://github.com/beancount/beancount/stargazers"><img src="https://img.shields.io/github/stars/beancount/beancount?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Beancount (Plain-Text Accounting)](https://github.com/beancount/beancount)** <a href="https://github.com/beancount/beancount/stargazers"><img src="https://img.shields.io/github/stars/beancount/beancount?style=social&color=white" alt="GitHub_Stars"/></a>  
   Double-entry plain-text accounting system ideal for tracking capital gains, cost basis, wash sales, and exporting tax-ready schedules.
 
-- **[Direct File (IRS Open-Source Tax Engine)](https://github.com/IRS-Public/direct-file)** <a href="https://github.com/IRS-Public/direct-file/stargazers"><img src="https://img.shields.io/github/stars/IRS-Public/direct-file?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Direct File (IRS Open-Source Tax Engine)](https://github.com/IRS-Public/direct-file)** <a href="https://github.com/IRS-Public/direct-file/stargazers"><img src="https://img.shields.io/github/stars/IRS-Public/direct-file?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source tax calculation engine and fact-graph repository released by the IRS, modeling US federal tax law rules, credits, and deductions in Scala/TypeScript.
 
-- **[GnuCash](https://github.com/GnuCash/gnucash)** <a href="https://github.com/GnuCash/gnucash/stargazers"><img src="https://img.shields.io/github/stars/GnuCash/gnucash?style=social&color=white" alt="GitHub stars"/></a>  
+- **[GnuCash](https://github.com/GnuCash/gnucash)** <a href="https://github.com/GnuCash/gnucash/stargazers"><img src="https://img.shields.io/github/stars/GnuCash/gnucash?style=social&color=white" alt="GitHub_Stars"/></a>  
   Cross-platform desktop double-entry accounting software with built-in TXF tax-form export, income/expense tracking, and small-business reporting.
 
-- **[UsTaxes (`ustaxes.org`)](https://github.com/ustaxes/ustaxes)** <a href="https://github.com/ustaxes/ustaxes/stargazers"><img src="https://img.shields.io/github/stars/ustaxes/ustaxes?style=social&color=white" alt="GitHub stars"/></a>  
+- **[UsTaxes (`ustaxes.org`)](https://github.com/ustaxes/ustaxes)** <a href="https://github.com/ustaxes/ustaxes/stargazers"><img src="https://img.shields.io/github/stars/ustaxes/ustaxes?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source, browser-based and locally runnable US Federal income tax filing application supporting Form 1040, W-2, 1099s, Schedule C/D/E, and direct IRS Modernized e-File (MeF) XML generation.
 
-- **[Tax-Calculator (PSLmodels)](https://github.com/PSLmodels/Tax-Calculator)** <a href="https://github.com/PSLmodels/Tax-Calculator/stargazers"><img src="https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Tax-Calculator (PSLmodels)](https://github.com/PSLmodels/Tax-Calculator)** <a href="https://github.com/PSLmodels/Tax-Calculator/stargazers"><img src="https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source US federal individual income and payroll tax microsimulation model maintained by the Policy Simulation Library for analyzing tax liabilities and policy reforms.
 
-- **[OpenFisca](https://github.com/openfisca/openfisca-core)** <a href="https://github.com/openfisca/openfisca-core/stargazers"><img src="https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white" alt="GitHub stars"/></a>  
+- **[OpenFisca](https://github.com/openfisca/openfisca-core)** <a href="https://github.com/openfisca/openfisca-core/stargazers"><img src="https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white" alt="GitHub_Stars"/></a>  
   Versatile open-source rules engine written in Python for encoding national tax and benefit legislation into auditable, testable software models (used in France, Canada, Australia, and beyond).
 
-- **[PolicyEngine (US / UK / Canada)](https://github.com/PolicyEngine/policyengine-us)** <a href="https://github.com/PolicyEngine/policyengine-us/stargazers"><img src="https://img.shields.io/github/stars/PolicyEngine/policyengine-us?style=social&color=white" alt="GitHub stars"/></a>  
+- **[PolicyEngine (US / UK / Canada)](https://github.com/PolicyEngine/policyengine-us)** <a href="https://github.com/PolicyEngine/policyengine-us/stargazers"><img src="https://img.shields.io/github/stars/PolicyEngine/policyengine-us?style=social&color=white" alt="GitHub_Stars"/></a>  
   Comprehensive open-source microsimulation and tax-benefit calculation engine written in Python modeling federal and state income taxes, payroll taxes, and public benefits.
 
-- **[Tax-Brain (PSLmodels)](https://github.com/PSLmodels/Tax-Brain)** <a href="https://github.com/PSLmodels/Tax-Brain/stargazers"><img src="https://img.shields.io/github/stars/PSLmodels/Tax-Brain?style=social&color=white" alt="GitHub stars"/></a>  
+- **[Tax-Brain (PSLmodels)](https://github.com/PSLmodels/Tax-Brain)** <a href="https://github.com/PSLmodels/Tax-Brain/stargazers"><img src="https://img.shields.io/github/stars/PSLmodels/Tax-Brain?style=social&color=white" alt="GitHub_Stars"/></a>  
   Open-source web interface and Python wrapper for running interactive US tax policy and personal tax liability simulations.
 
 ## ⭐ Star History
@@ -108,3 +108,12 @@ If you found this curated list helpful, please consider:
 - 📢 **Sharing** it with your network
 
 ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Desktop-Tax-Preparation&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Desktop-Tax-Preparation_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Desktop-Tax-Preparation_growth.svg">
+  </picture>
+</a>
